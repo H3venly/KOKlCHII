@@ -1,1 +1,3 @@
-<img width="493" height="1487" alt="Danganronpa_V3_Kokichi_Oma_Fullbody_Sprite_%2822%29" src="https://github.com/user-attachments/assets/564e935a-70b0-4109-bcf3-b0e6fa120755" />
+<div align="center">
+
+<img width="600" height="400" alt="d8ef94ff-678e-4423-bcc5-18ef28e84ded_removalai_preview" src="https://github.com/user-attachments/assets/ea0303ff-3923-4956-b114-30c2ca39be66" />
